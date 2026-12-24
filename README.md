@@ -11,10 +11,6 @@ Python `numpy` and `sympy`.
 ### Theoretical Methods
 Penrose graphical notation, tensor category, category theory, quantum groups, Hopf algebra, linear algebra, representation theory, topology, knot theory.
 
-### Roadmap
-This project is a work in progress. The following are planned improvements.
-- [ ] Fix the q^3 factor issue
-- [ ] Integrate the algorithm into a Django web application that allow users to drag graphical components to complete the diagram of a knot and get its Jones Polynomial
 
 ### Author
 Visit my homepage https://cesail.github.io.
