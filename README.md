@@ -1,12 +1,13 @@
 # Jones-Polynomial-Calculation
 
-![knot](images/Knot6-3.jpg)
+<img src="./images/Knot6-3.jpg" width="50%" /> 
+
 Example of knot decomposition of knot 6-3 (right) into Penrose graphical components (left).
 
 ## Overview
-Jones polynomial is a knot invariant.
-This Jupyter notebook walks through steps to calculate the Jones polynomial of a knot
- by realizing the diagram of the knot as the Penrose graphical notation of a certain subcategory of the tensor category $U_q(sl_2)$-mod.
+Jones polynomial is a knot invariant. This Jupyter notebook walks through steps to calculate the Jones polynomial of a knot by realizing the diagram of the knot as the Penrose graphical notation of a certain subcategory of the tensor category $U_q(sl_2)$-mod. 
+
+This algorithm is part of my work towards the Preliminary Exam of my PhD program.
 
 ### Tech Stack
 Python `numpy` and `sympy`.
