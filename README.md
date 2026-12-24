@@ -1,5 +1,8 @@
 # Jones-Polynomial-Calculation
 
+![knot](images/Knot6-3.jpg)
+Example of knot decomposition of knot 6-3 (right) into Penrose graphical components (left).
+
 ## Overview
 Jones polynomial is a knot invariant.
 This Jupyter notebook walks through steps to calculate the Jones polynomial of a knot
